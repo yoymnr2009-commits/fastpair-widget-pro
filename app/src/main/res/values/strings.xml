@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fast Pair סוללה Pro</string>
+    <string name="widget_name">סוללת אוזניות Fast Pair Pro</string>
+    <string name="widget_desc">מציג טבעות סוללה לימין, נרתיק ושמאל, כפתור ראדר לרענון ופותח את פרטי המכשיר בלחיצה</string>
+    <string name="notif_listener_label">קריאת סוללת אוזניות (Fast Pair Pro)</string>
+</resources>

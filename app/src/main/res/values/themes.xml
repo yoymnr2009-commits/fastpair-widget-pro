@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FastPairPro" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg_root</item>
+        <item name="android:statusBarColor">@color/bg_root</item>
+        <item name="android:navigationBarColor">@color/bg_nav</item>
+        <item name="colorAccent">@color/accent_sky</item>
+        <item name="android:colorControlActivated">@color/accent_sky</item>
+    </style>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded dark navy background -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M24,6 H84 A18,18 0 0 1 102,24 V84 A18,18 0 0 1 84,102 H24 A18,18 0 0 1 6,84 V24 A18,18 0 0 1 24,6 Z" />
+    <!-- Subtle inner track ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#283548"
+        android:strokeWidth="6"
+        android:pathData="M54,19 A35,35 0 1 1 53.99,19 Z" />
+    <!-- Glowing green-cyan battery arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M54,19 A35,35 0 1 1 23.7,71.5" />
+    <!-- Sky blue accent top-left arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M20.5,63.5 A35,35 0 0 1 44,20.5" />
+    <!-- Left earbud -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M37,43 A8,8 0 0 1 51,48 V54 A6,6 0 0 1 45,60 H42 V72 A3,3 0 0 1 36,72 V48 A8,8 0 0 1 37,43 Z" />
+    <!-- Right earbud -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M71,43 A8,8 0 0 0 57,48 V54 A6,6 0 0 0 63,60 H66 V72 A3,3 0 0 0 72,72 V48 A8,8 0 0 0 71,43 Z" />
+</vector>
